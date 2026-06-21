@@ -1,0 +1,16 @@
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 5\MorseCodeConverter\MorseCodeConverter\bin\Debug\net10.0-windows\MorseCodeConverter.exe
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 5\MorseCodeConverter\MorseCodeConverter\bin\Debug\net10.0-windows\MorseCodeConverter.deps.json
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 5\MorseCodeConverter\MorseCodeConverter\bin\Debug\net10.0-windows\MorseCodeConverter.runtimeconfig.json
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 5\MorseCodeConverter\MorseCodeConverter\bin\Debug\net10.0-windows\MorseCodeConverter.dll
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 5\MorseCodeConverter\MorseCodeConverter\bin\Debug\net10.0-windows\MorseCodeConverter.pdb
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 5\MorseCodeConverter\MorseCodeConverter\obj\Debug\net10.0-windows\MorseCodeConverter.Form1.resources
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 5\MorseCodeConverter\MorseCodeConverter\obj\Debug\net10.0-windows\MorseCodeConverter.csproj.GenerateResource.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 5\MorseCodeConverter\MorseCodeConverter\obj\Debug\net10.0-windows\MorseCodeConverter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 5\MorseCodeConverter\MorseCodeConverter\obj\Debug\net10.0-windows\MorseCodeConverter.AssemblyInfoInputs.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 5\MorseCodeConverter\MorseCodeConverter\obj\Debug\net10.0-windows\MorseCodeConverter.AssemblyInfo.cs
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 5\MorseCodeConverter\MorseCodeConverter\obj\Debug\net10.0-windows\MorseCodeConverter.csproj.CoreCompileInputs.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 5\MorseCodeConverter\MorseCodeConverter\obj\Debug\net10.0-windows\MorseCodeConverter.dll
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 5\MorseCodeConverter\MorseCodeConverter\obj\Debug\net10.0-windows\refint\MorseCodeConverter.dll
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 5\MorseCodeConverter\MorseCodeConverter\obj\Debug\net10.0-windows\MorseCodeConverter.pdb
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 5\MorseCodeConverter\MorseCodeConverter\obj\Debug\net10.0-windows\MorseCodeConverter.genruntimeconfig.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 5\MorseCodeConverter\MorseCodeConverter\obj\Debug\net10.0-windows\ref\MorseCodeConverter.dll
